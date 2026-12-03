@@ -1,20 +1,20 @@
 {
   "EURUSD": {
-    "date": "2026-12-02",
-    "swept": "high",
-    "sweep_price": 1.08735,
-    "sweep_index": 286,
-    "mss_confirmed": false,
-    "leg_extreme": null,
+    "date": "2026-12-03",
+    "swept": "low",
+    "sweep_price": 1.08117,
+    "sweep_index": 287,
+    "mss_confirmed": true,
+    "leg_extreme": 1.08403,
     "alerted": false,
     "sweep_notified": true,
-    "mss_notified": false
+    "mss_notified": true
   },
   "GBPUSD": {
-    "date": "2026-12-02",
-    "swept": "high",
-    "sweep_price": 1.30253,
-    "sweep_index": 287,
+    "date": "2026-12-03",
+    "swept": "low",
+    "sweep_price": 1.29539,
+    "sweep_index": 285,
     "mss_confirmed": false,
     "leg_extreme": null,
     "alerted": false,
