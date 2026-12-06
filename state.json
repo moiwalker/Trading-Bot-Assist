@@ -13,7 +13,7 @@
   "GBPUSD": {
     "date": "2026-12-06",
     "swept": "high",
-    "sweep_price": 1.29966,
+    "sweep_price": 1.3001,
     "sweep_index": 269,
     "mss_confirmed": false,
     "leg_extreme": null,
