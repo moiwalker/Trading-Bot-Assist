@@ -2,7 +2,7 @@
   "EURUSD": {
     "date": "2026-12-16",
     "swept": "low",
-    "sweep_price": 1.06749,
+    "sweep_price": 1.06622,
     "sweep_index": 197,
     "mss_confirmed": false,
     "leg_extreme": null,
@@ -13,7 +13,7 @@
   "GBPUSD": {
     "date": "2026-12-16",
     "swept": "low",
-    "sweep_price": 1.27306,
+    "sweep_price": 1.27293,
     "sweep_index": 186,
     "mss_confirmed": false,
     "leg_extreme": null,
