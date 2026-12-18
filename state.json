@@ -2,7 +2,7 @@
   "EURUSD": {
     "date": "2026-12-18",
     "swept": "low",
-    "sweep_price": 1.07124,
+    "sweep_price": 1.06728,
     "sweep_index": 282,
     "mss_confirmed": false,
     "leg_extreme": null,
@@ -16,7 +16,7 @@
     "sweep_price": 1.28176,
     "sweep_index": 279,
     "mss_confirmed": true,
-    "leg_extreme": 1.27786,
+    "leg_extreme": 1.27648,
     "alerted": false,
     "sweep_notified": true,
     "mss_notified": true
