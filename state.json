@@ -15,10 +15,10 @@
     "swept": "low",
     "sweep_price": 1.27659,
     "sweep_index": 275,
-    "mss_confirmed": false,
-    "leg_extreme": null,
+    "mss_confirmed": true,
+    "leg_extreme": 1.27804,
     "alerted": false,
     "sweep_notified": true,
-    "mss_notified": false
+    "mss_notified": true
   }
 }
