@@ -6,7 +6,7 @@
     "sweep_index": 264,
     "mss_confirmed": true,
     "leg_extreme": 1.06561,
-    "alerted": false,
+    "alerted": true,
     "sweep_notified": true,
     "mss_notified": true
   },
@@ -16,7 +16,7 @@
     "sweep_price": 1.27659,
     "sweep_index": 275,
     "mss_confirmed": true,
-    "leg_extreme": 1.27804,
+    "leg_extreme": 1.27841,
     "alerted": false,
     "sweep_notified": true,
     "mss_notified": true
