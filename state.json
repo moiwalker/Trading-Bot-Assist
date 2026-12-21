@@ -17,7 +17,7 @@
     "sweep_index": 252,
     "mss_confirmed": true,
     "leg_extreme": 1.27957,
-    "alerted": false,
+    "alerted": true,
     "sweep_notified": true,
     "mss_notified": true
   }
